@@ -15,7 +15,6 @@ export type CaseStudy = {
   summary: string[];
   highlights: string[];
   stack: string[];
-  images?: string[];
 };
 
 export const DATA = {
@@ -123,7 +122,6 @@ export const DATA = {
         "Implemented client login and tested across browsers and mobile devices before launch.",
       ],
       stack: ["React", "Remix", "TypeScript", "Prisma", "MongoDB", "Tailwind CSS", "Paystack API"],
-      images: ["/bo-login.png", "/bo-1.png", "/bo-2.png", "/bo-3.png"],
     },
   ] satisfies CaseStudy[],
 };

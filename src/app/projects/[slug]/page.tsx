@@ -1,6 +1,5 @@
 import { DATA } from "@/data/resume";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -44,22 +43,6 @@ export default function ProjectPage({ params }: Params) {
           <li key={h}>{h}</li>
         ))}
       </ul>
-
-      {"images" in project && project.images && (
-        <div className="mt-12 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {project.images.map((src, i) => (
-            <div key={src} className="relative aspect-[16/10] overflow-hidden rounded-md border">
-              <Image
-                src={src}
-                alt={`${project.title} screenshot ${i + 1}`}
-                fill
-                sizes="(min-width: 640px) 340px, 100vw"
-                className="object-cover object-top"
-              />
-            </div>
-          ))}
-        </div>
-      )}
 
       <h2 className="mb-3 mt-12 text-sm text-muted-foreground">Stack</h2>
       <p className="text-sm">{project.stack.join(" · ")}</p>
