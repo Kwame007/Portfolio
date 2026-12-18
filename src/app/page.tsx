@@ -34,7 +34,7 @@ export default function Page() {
 
       <div className="mt-6 space-y-4 leading-relaxed">
         <p>
-          I&apos;m a frontend engineer who builds AI-powered products and the fast, reliable
+          I&apos;m a software engineer who builds AI-powered products and the fast, reliable
           interfaces around them. Most recently I owned the AI interview-practice tool on{" "}
           <a
             href="https://amalitech.com"
