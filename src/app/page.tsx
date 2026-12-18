@@ -35,8 +35,16 @@ export default function Page() {
       <div className="mt-6 space-y-4 leading-relaxed">
         <p>
           I&apos;m a frontend engineer who builds AI-powered products and the fast, reliable
-          interfaces around them. Most recently I owned the AI interview-practice tool on
-          AmaliTech&apos;s internal AI platform, used by 400+ employees, and I led the frontend
+          interfaces around them. Most recently I owned the AI interview-practice tool on{" "}
+          <a
+            href="https://amalitech.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="serif link-underline"
+          >
+            AmaliTech
+          </a>
+          &apos;s internal AI platform, used by 400+ employees, and I led the frontend
           rebuild of{" "}
           <a
             href="https://meqasa.com"
