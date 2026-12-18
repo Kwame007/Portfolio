@@ -77,8 +77,8 @@ export const DATA = {
   projects: [
     {
       slug: "meqasa-v2",
-      title: "meqasa v2",
-      tagline: "Rebuilt Ghana's property listings site in Next.js: 31 pages, 173 merged PRs.",
+      title: "Meqasa v2",
+      tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
       role: "Primary frontend engineer",
       period: "2025 – 2026",
       summary: [
