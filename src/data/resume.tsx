@@ -66,15 +66,11 @@ export const DATA = {
     },
     {
       name: "Mentor",
-      description: "Guiding a junior developer through AmaliTech's internship programme.",
+      description: "Helping a junior developer grow through AmaliTech's internship programme.",
     },
     {
       name: "Speaker",
       description: "From Agent to Orchestra: agentic coding with Claude Code.",
-    },
-    {
-      name: "AWS Hackathon",
-      description: "3rd of 25+ teams, judged on methodology.",
     },
   ] satisfies Row[],
 
