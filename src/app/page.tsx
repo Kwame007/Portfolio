@@ -7,8 +7,12 @@ function Em({ children }: { children: React.ReactNode }) {
 }
 
 function Contact({ href, children }: { href: string; children: React.ReactNode }) {
+  const external = href.startsWith("http");
   return (
-    <a href={href} className="group inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground">
+    <a
+      href={href}
+      {...(external && { target: "_blank", rel: "noopener noreferrer" })}
+      className="group inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground">
       <span aria-hidden className="transition-transform group-hover:-translate-y-px group-hover:translate-x-px">
         ↗
       </span>
@@ -68,7 +72,8 @@ export default function Page() {
       <Squiggle />
 
       <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
-        <Contact href={`mailto:${DATA.email}`}>love to talk?</Contact>
+        <Contact href={DATA.booking || `mailto:${DATA.email}`}>love to talk?</Contact>
+        {DATA.booking && <Contact href={`mailto:${DATA.email}`}>email me</Contact>}
         <Contact href={DATA.social.github}>code on github</Contact>
         <Contact href={DATA.social.linkedin}>connect on linkedin</Contact>
       </div>

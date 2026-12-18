@@ -1,4 +1,3 @@
-import { SiteFooter } from "@/components/site-footer";
 import { SiteNav } from "@/components/site-nav";
 import { ThemeProvider } from "@/components/theme-provider";
 import { DATA } from "@/data/resume";
@@ -48,7 +47,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <SiteNav />
             {children}
           </main>
-          <SiteFooter />
         </ThemeProvider>
       </body>
     </html>

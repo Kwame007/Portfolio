@@ -24,6 +24,9 @@ export const DATA = {
   description:
     "Frontend engineer building AI-powered products and the fast, reliable interfaces around them.",
   email: "clementnyarkoadjei007@gmail.com",
+  // Paste your Calendly (or Cal.com) link here, e.g. "https://calendly.com/your-name/30min".
+  // While it is empty, "love to talk?" falls back to email.
+  booking: "",
   social: {
     github: "https://github.com/Kwame007",
     linkedin: "https://www.linkedin.com/in/clement-adjei-2474aa1b2/",
