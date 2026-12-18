@@ -40,9 +40,9 @@ export const DATA = {
       meta: "2026",
     },
     {
-      name: "meqasa",
+      name: "Meqasa",
       href: "https://meqasa.com",
-      description: "Frontend engineer (contract), leading the v2 rebuild.",
+      description: "Frontend engineer (contract), leading the Meqasa version two rebuild.",
       meta: "2023 – now",
     },
     {
