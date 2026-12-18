@@ -48,7 +48,7 @@ export const DATA = {
     {
       name: "Servinn",
       href: "https://www.servinn.co",
-      description: "Co-building a hospitality ordering platform, now live with venues.",
+      description: "Co-founder, building a hospitality ordering platform now live with venues.",
       meta: "2022 – now",
     },
     {
@@ -120,12 +120,12 @@ export const DATA = {
       slug: "servinn",
       title: "Servinn",
       tagline: "QR ordering for guests and a sales dashboard for venues, live with real venues.",
-      role: "Co-builder, frontend",
+      role: "Co-founder, frontend",
       period: "2022 – now",
       href: "https://www.servinn.co",
       summary: [
-        "Servinn is a hospitality platform I'm co-building with a friend alongside my main role, taken from first commit to venues taking real orders and payments through it. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
-        "I work across both sides: the guest ordering app and the venue dashboard.",
+        "Servinn is a hospitality platform I co-founded and have taken from first commit to venues taking real orders and payments through it. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
+        "I own the frontend across both products: the guest ordering app and the venue dashboard.",
       ],
       highlights: [
         "Built the guest ordering flow: order types, cart and checkout validation, order notes and pickup times.",
