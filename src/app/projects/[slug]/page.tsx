@@ -1,30 +1,62 @@
-import BlurFade from '@/components/magicui/blur-fade';
-import ProjectDetails from '@/components/project-details';
-import { DATA } from '@/data/resume';
-import React from 'react'
+import { DATA } from "@/data/resume";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
 
-// export async function generateStaticParams() {
-//   const posts = await getBlogPosts();
-//   return posts.map((post) => ({ slug: post.slug }));
-// }
+type Params = { params: { slug: string } };
 
+const getProject = (slug: string) => DATA.projects.find((p) => p.slug === slug);
 
+export function generateStaticParams() {
+  return DATA.projects.map((p) => ({ slug: p.slug }));
+}
 
+export function generateMetadata({ params }: Params): Metadata {
+  const project = getProject(params.slug);
+  return project ? { title: project.title, description: project.tagline } : {};
+}
 
-const BLUR_FADE_DELAY = 0.1;
+export default function ProjectPage({ params }: Params) {
+  const project = getProject(params.slug);
+  if (!project) notFound();
 
-export default function page({params}: {params: {slug: string}}) {
-  
-  const project = DATA.projects.find((project) => project.id === params.slug) 
-  console.log(params.slug)
-  console.log(project)
- 
   return (
-    <section id="details">
-      <BlurFade delay={BLUR_FADE_DELAY}>
-        <ProjectDetails project={project} />
-      </BlurFade>
+    <article>
+      <Link href="/projects" className="text-sm text-muted-foreground hover:text-foreground">
+        ← all projects
+      </Link>
 
-    </section>
-  )
+      <h1 className="mt-6 text-2xl font-medium tracking-tight">{project.title}</h1>
+      <p className="mt-1 text-lg text-muted-foreground">
+        {project.role} · {project.period}
+      </p>
+
+      <div className="mt-6 space-y-4 leading-relaxed">
+        {project.summary.map((para) => (
+          <p key={para}>{para}</p>
+        ))}
+      </div>
+
+      <h2 className="mb-3 mt-12 text-sm text-muted-foreground">What I did</h2>
+      <ul className="list-disc space-y-2 pl-5 leading-relaxed marker:text-muted-foreground">
+        {project.highlights.map((h) => (
+          <li key={h}>{h}</li>
+        ))}
+      </ul>
+
+      <h2 className="mb-3 mt-12 text-sm text-muted-foreground">Stack</h2>
+      <p className="text-sm">{project.stack.join(" · ")}</p>
+
+      {"href" in project && project.href && (
+        <a
+          href={project.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-8 inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
+        >
+          <span aria-hidden>↗</span> visit the site
+        </a>
+      )}
+    </article>
+  );
 }
