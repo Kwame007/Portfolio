@@ -37,7 +37,16 @@ export default function Page() {
           I&apos;m a frontend engineer who builds AI-powered products and the fast, reliable
           interfaces around them. Most recently I owned the AI interview-practice tool on
           AmaliTech&apos;s internal AI platform, used by 400+ employees, and I led the frontend
-          rebuild of meqasa.com, Ghana&apos;s property listings site.
+          rebuild of{" "}
+          <a
+            href="https://meqasa.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="serif link-underline"
+          >
+            meqasa.com
+          </a>
+          , Ghana&apos;s property listings site.
         </p>
         <p>
           I work mostly in <Em>TypeScript</Em>, <Em>Angular</Em>, <Em>React</Em> and{" "}
