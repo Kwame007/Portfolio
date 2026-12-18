@@ -46,6 +46,12 @@ export const DATA = {
       meta: "2023 – now",
     },
     {
+      name: "Servinn",
+      href: "https://www.servinn.co",
+      description: "Co-building a hospitality ordering and venue platform, on the side.",
+      meta: "2022 – now",
+    },
+    {
       name: "Bonsu Capital",
       href: "https://bonsucapital.com",
       description: "Client dashboard and online payments for an investment fund.",
@@ -109,6 +115,25 @@ export const DATA = {
         "Added interview history with scores, trends and search, and made live sessions survive a reload or crash.",
       ],
       stack: ["Angular", "TypeScript", "Signals", "NgRx", "OpenAI Realtime API", "Tailwind CSS", "Jest"],
+    },
+    {
+      slug: "servinn",
+      title: "Servinn",
+      tagline: "QR ordering for guests and a sales dashboard for venues, built with a friend.",
+      role: "Co-builder, frontend",
+      period: "2022 – now",
+      href: "https://www.servinn.co",
+      summary: [
+        "Servinn is a live hospitality platform I'm co-building with a friend alongside my main role. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
+        "I work across both sides: the guest ordering app and the venue dashboard.",
+      ],
+      highlights: [
+        "Built the guest ordering flow: order types, cart and checkout validation, order notes and pickup times.",
+        "Added live venue status and item availability, so guests only order what a venue can actually serve.",
+        "Built the dashboard's sales reports, with a revenue chart, orders table, product, staff and venue breakdowns and CSV export, counting only completed, paid orders.",
+        "Built payment management with filters, key metrics and a details view, and period filters for dashboard statistics.",
+      ],
+      stack: ["Next.js", "React", "TypeScript", "GraphQL (Apollo)", "Biome"],
     },
     {
       slug: "bonsu-capital",
