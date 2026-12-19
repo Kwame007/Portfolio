@@ -48,7 +48,7 @@ export const DATA = {
     {
       name: "Servinn",
       href: "https://www.servinn.co",
-      description: "Frontend engineer for a hospitality ordering platform now live with venues.",
+      description: "Frontend engineer for a hospitality ordering platform, from guest QR ordering to the venue dashboard.",
       meta: "2022 – now",
     },
     {
@@ -115,12 +115,12 @@ export const DATA = {
     {
       slug: "servinn",
       title: "Servinn",
-      tagline: "QR ordering for guests and a sales dashboard for venues, live with real venues.",
+      tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue.",
       role: "Frontend engineer",
       period: "2022 – now",
       href: "https://www.servinn.co",
       summary: [
-        "Servinn grew out of a problem my college friend Bawuah Boakye and I kept seeing in Ghana: hospitality venues juggling orders, payments and staff by hand. We built it together into an ordering platform now live with venues taking real orders and payments. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
+        "Servinn grew out of a problem my college friend Bawuah Boakye and I kept seeing in Ghana: hospitality venues juggling orders, payments and staff by hand. We built it together into a two-sided ordering platform and piloted it with a venue that has kept using it since. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
         "I own the frontend across both products: the guest ordering app and the venue dashboard.",
       ],
       highlights: [
