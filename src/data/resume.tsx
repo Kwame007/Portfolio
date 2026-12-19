@@ -66,7 +66,7 @@ export const DATA = {
     },
     {
       name: "Mentor",
-      description: "Helping a junior developer grow through AmaliTech's internship programme.",
+      description: "Helped a junior developer grow through AmaliTech's internship programme.",
     },
     {
       name: "Speaker",
