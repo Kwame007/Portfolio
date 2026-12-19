@@ -19,7 +19,7 @@ export type CaseStudy = {
 
 export const DATA = {
   name: "Clement Adjei",
-  role: "Software Engineer · AI Products | Angular, React, Next.js, TypeScript",
+  role: "Software Engineer (Frontend) · AI Products | Angular, React, Next.js, TypeScript",
   url: "https://portfolio-kwame007s-projects.vercel.app",
   description:
     "Software engineer building AI-powered products and the fast, reliable interfaces around them.",
@@ -129,7 +129,7 @@ export const DATA = {
         "Built the dashboard's sales reports, with a revenue chart, orders table, product, staff and venue breakdowns and CSV export, counting only completed, paid orders.",
         "Built payment management with filters, key metrics and a details view, and period filters for dashboard statistics.",
       ],
-      stack: ["Next.js", "React", "TypeScript", "GraphQL (Apollo)", "Biome"],
+      stack: ["Next.js", "Remix", "React", "TypeScript", "GraphQL (Apollo)", "Biome"],
     },
     {
       slug: "bonsu-capital",
