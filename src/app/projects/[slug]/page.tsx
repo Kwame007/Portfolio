@@ -1,4 +1,4 @@
-import { DATA } from "@/data/resume";
+import { DATA, type Decision } from "@/data/resume";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -19,6 +19,7 @@ export function generateMetadata({ params }: Params): Metadata {
 export default function ProjectPage({ params }: Params) {
   const project = getProject(params.slug);
   if (!project) notFound();
+  const decisions: Decision[] = "decisions" in project ? (project.decisions as Decision[]) : [];
 
   return (
     <article>
@@ -43,6 +44,53 @@ export default function ProjectPage({ params }: Params) {
           <li key={h}>{h}</li>
         ))}
       </ul>
+
+      {decisions.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-6 text-sm text-muted-foreground">Key decisions</h2>
+          <div className="space-y-12">
+            {decisions.map((d, i) => (
+              <section key={d.title} aria-labelledby={`decision-${i}`}>
+                <h3 id={`decision-${i}`} className="text-lg font-medium tracking-tight">
+                  {d.title}
+                </h3>
+                <dl className="mt-3 space-y-4 leading-relaxed">
+                  <div>
+                    <dt className="text-sm text-muted-foreground">Problem</dt>
+                    <dd className="mt-1">{d.problem}</dd>
+                  </div>
+                  {d.options && d.options.length > 0 && (
+                    <div>
+                      <dt className="text-sm text-muted-foreground">Options considered</dt>
+                      <dd className="mt-1">
+                        <ul className="list-disc space-y-1 pl-5 marker:text-muted-foreground">
+                          {d.options.map((o) => (
+                            <li key={o}>{o}</li>
+                          ))}
+                        </ul>
+                      </dd>
+                    </div>
+                  )}
+                  <div>
+                    <dt className="text-sm text-muted-foreground">Decision</dt>
+                    <dd className="mt-1">{d.decision}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-sm text-muted-foreground">Result</dt>
+                    <dd className="mt-1">{d.result}</dd>
+                  </div>
+                  {d.limits && (
+                    <div>
+                      <dt className="text-sm text-muted-foreground">What this doesn&apos;t prove</dt>
+                      <dd className="mt-1 text-muted-foreground">{d.limits}</dd>
+                    </div>
+                  )}
+                </dl>
+              </section>
+            ))}
+          </div>
+        </section>
+      )}
 
       <h2 className="mb-3 mt-12 text-sm text-muted-foreground">Stack</h2>
       <p className="text-sm">{project.stack.join(" · ")}</p>
