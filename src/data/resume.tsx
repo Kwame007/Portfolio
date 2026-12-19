@@ -201,8 +201,8 @@ export const DATA = {
     },
     {
       "slug": "ai-platform",
-      "title": "Internal AI platform: speed, resilience and upgrade",
-      "tagline": "Cut ~1.6 MB from every first load, made one bad request stop locking users out, and ran the framework upgrade.",
+      "title": "Internal AI platform",
+      "tagline": "~1.6 MB off every first load, no more app-wide lockouts from one failed request, and Angular 17 → 20 shipped phase by phase.",
       "role": "Frontend engineer",
       "period": "2026",
       "note": "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
@@ -268,7 +268,7 @@ export const DATA = {
     {
       slug: "servinn",
       title: "Servinn",
-      tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue.",
+      tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue that still uses it.",
       role: "Frontend engineer",
       period: "2022 – now",
       href: "https://www.servinn.co",
