@@ -49,19 +49,19 @@ export const DATA = {
       name: "AmaliTech",
       href: "/projects/ai-mock-interviewer",
       description: "Frontend engineer on the company's internal AI platform, available to 400+ employees.",
-      meta: "2026 – now",
+      meta: "Feb 2026 – now",
     },
     {
       name: "Meqasa",
       href: "/projects/meqasa-v2",
       description: "Sole frontend engineer (UI/UX), rebuilding the site in Next.js with the CEO.",
-      meta: "2023 – now",
+      meta: "Mar 2023 – now",
     },
     {
       name: "Servinn",
       href: "/projects/servinn",
       description: "Frontend engineer for a hospitality ordering platform, from guest QR ordering to the venue dashboard.",
-      meta: "2022 – now",
+      meta: "Dec 2022 – now",
     },
   ] satisfies Row[],
 
@@ -90,7 +90,7 @@ export const DATA = {
       title: "Meqasa v2",
       tagline: "Rebuilt Ghana's property listings site: search layout and filters now appear immediately, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
-      period: "2023 – now",
+      period: "Mar 2023 – now",
       href: "https://test.meqasa.com",
       hrefLabel: "visit the pre-launch site",
       summary: [
@@ -208,7 +208,7 @@ export const DATA = {
       "title": "Internal AI platform",
       "tagline": "~1.6 MB off every first load, no more app-wide lockouts from one failed request, and Angular 17 → 20 shipped phase by phase.",
       "role": "Frontend engineer",
-      "period": "2026",
+      "period": "Feb 2026 – now",
       "note": "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
       "summary": [
         "AmaliTech's internal AI platform is available to all 400+ employees: they use it to ask questions across company documents in SharePoint and Confluence, practise interviews and take skill assessments.",
@@ -274,7 +274,7 @@ export const DATA = {
       title: "Servinn",
       tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue that still uses it.",
       role: "Frontend engineer",
-      period: "2022 – now",
+      period: "Dec 2022 – now",
       href: "https://www.servinn.co",
       summary: [
         "Servinn grew out of a problem my college friend Bawuah Boakye and I kept seeing in Ghana: hospitality venues juggling orders, payments and staff by hand. We built it together into a two-sided ordering platform and piloted it with a venue that has kept using it since. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
