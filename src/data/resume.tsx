@@ -19,7 +19,7 @@ export type CaseStudy = {
 
 export const DATA = {
   name: "Clement Adjei",
-  role: "Software Engineer · AI Products | Angular, React, Next.js, TypeScript",
+  role: "Software Engineer (Frontend) · AI Products | Angular, React, Next.js, TypeScript",
   url: "https://portfolio-kwame007s-projects.vercel.app",
   description:
     "Software engineer building AI-powered products and the fast, reliable interfaces around them.",
@@ -54,8 +54,8 @@ export const DATA = {
     {
       name: "Bonsu Capital",
       href: "https://bonsucapital.com",
-      description: "Client dashboard and online payments for an investment fund.",
-      meta: "2024",
+      description: "Client portal and online payments for an investment fund.",
+      meta: "2023 – 2024",
     },
   ] satisfies Row[],
 
@@ -129,23 +129,24 @@ export const DATA = {
         "Built the dashboard's sales reports, with a revenue chart, orders table, product, staff and venue breakdowns and CSV export, counting only completed, paid orders.",
         "Built payment management with filters, key metrics and a details view, and period filters for dashboard statistics.",
       ],
-      stack: ["Next.js", "React", "TypeScript", "GraphQL (Apollo)", "Biome"],
+      stack: ["Next.js", "Remix", "React", "TypeScript", "GraphQL (Apollo)", "Biome"],
     },
     {
       slug: "bonsu-capital",
       title: "Bonsu Capital",
       tagline: "Investment fund dashboard with online contributions via Paystack.",
-      role: "Frontend engineer (contract)",
-      period: "2024",
+      role: "Frontend engineer (contract via Relogics)",
+      period: "2023 – 2024",
       href: "https://bonsucapital.com",
       summary: [
-        "Bonsu Capital is an investment fund. I built its website and the client dashboard where clients manage their contributions, see performance and track their transaction history.",
+        "Bonsu Capital is an investment fund. On a contract through Relogics, I built the client side of its platform: the website and the client portal where clients make contributions, request withdrawals, see performance and track their transaction history, across 280+ commits alongside a backend engineer.",
       ],
       highlights: [
         "Integrated Paystack so clients can pay contributions online.",
-        "Implemented client login and tested across browsers and mobile devices before launch.",
+        "Built withdrawal requests next to contributions in the client portal.",
+        "Implemented client login, fixed mobile layout issues and tested across browsers and devices before launch.",
       ],
-      stack: ["React", "Remix", "TypeScript", "Prisma", "MongoDB", "Tailwind CSS", "Paystack API"],
+      stack: ["React", "Remix", "TypeScript", "Tailwind CSS", "Paystack API"],
     },
   ] satisfies CaseStudy[],
 };
