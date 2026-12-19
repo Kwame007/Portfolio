@@ -102,8 +102,12 @@ export default function ProjectPage({ params }: Params) {
           rel="noopener noreferrer"
           className="mt-8 inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
         >
-          <span aria-hidden>↗</span> visit the site
+          <span aria-hidden>↗</span> {"hrefLabel" in project && project.hrefLabel ? project.hrefLabel : "visit the site"}
         </a>
+      )}
+
+      {"note" in project && project.note && (
+        <p className="mt-8 text-sm text-muted-foreground">{project.note}</p>
       )}
     </article>
   );

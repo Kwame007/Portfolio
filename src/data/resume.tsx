@@ -21,6 +21,8 @@ export type CaseStudy = {
   role: string;
   period: string;
   href?: string;
+  hrefLabel?: string;
+  note?: string;
   summary: string[];
   highlights: string[];
   stack: string[];
@@ -85,6 +87,8 @@ export const DATA = {
       tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
       period: "2023 – now",
+      href: "https://test.meqasa.com",
+      hrefLabel: "visit the pre-launch site",
       summary: [
         "meqasa.com connects people in Ghana with homes, land and new developments. Its original PHP frontend was slow on phones and hard to change. As the sole frontend engineer, working directly with the CEO, I set the UI/UX direction for the new site, designed the screens that became its blueprint, and rebuilt it in Next.js, React and TypeScript.",
         "Because listings, prices and ads must always be current, I designed a rendering and caching approach that streams each page fresh from the backend, recorded the decisions in architecture decision records, and enforced them with automated tests. The rebuild is deployed pre-launch ahead of the public switch-over.",
@@ -147,6 +151,7 @@ export const DATA = {
       tagline: "AI interview practice for 400+ employees, scored against career levels.",
       role: "Owned end to end",
       period: "2026",
+      note: "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
       summary: [
         "AmaliTech's internal AI platform includes a mock interviewer that lets employees rehearse spoken interviews before internal interviews and promotions.",
         "When I took it over, the voice mode had silently stopped working and the scoring had never actually run. I turned it into a working practice platform: interviews grounded in each person's CV and target job, graded answer by answer, with a scored report and a history to track progress.",
@@ -200,6 +205,7 @@ export const DATA = {
       "tagline": "Cut ~1.6 MB from every first load, made one bad request stop locking users out, and ran the framework upgrade.",
       "role": "Frontend engineer",
       "period": "2026",
+      "note": "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
       "summary": [
         "AmaliTech's internal AI platform is available to all 400+ employees: they use it to ask questions across company documents in SharePoint and Confluence, practise interviews and take skill assessments.",
         "Beyond the mock interviewer, much of my work was on the platform itself: how fast it loads, how it behaves when something fails, and keeping it on supported, secure versions."
