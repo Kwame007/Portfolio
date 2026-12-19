@@ -22,7 +22,7 @@ export const DATA = {
   role: "Software Engineer · AI Products | Angular, React, Next.js, TypeScript",
   url: "https://portfolio-kwame007s-projects.vercel.app",
   description:
-    "Frontend engineer building AI-powered products and the fast, reliable interfaces around them.",
+    "Software engineer building AI-powered products and the fast, reliable interfaces around them.",
   email: "clementnyarkoadjei007@gmail.com",
   // Paste your Calendly (or Cal.com) link here, e.g. "https://calendly.com/your-name/30min".
   // While it is empty, "love to talk?" falls back to email.
