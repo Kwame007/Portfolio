@@ -19,7 +19,7 @@ export type CaseStudy = {
 
 export const DATA = {
   name: "Clement Adjei",
-  role: "Software Engineer · Frontend & AI",
+  role: "Software Engineer · AI Products | Angular, React, Next.js, TypeScript",
   url: "https://portfolio-kwame007s-projects.vercel.app",
   description:
     "Frontend engineer building AI-powered products and the fast, reliable interfaces around them.",
@@ -36,19 +36,19 @@ export const DATA = {
     {
       name: "AmaliTech",
       href: "https://amalitech.com",
-      description: "Frontend engineer on AmaliAI, the company's internal AI platform.",
-      meta: "2026 – 2027",
+      description: "Frontend engineer on the company's internal AI platform, used by 400+ employees.",
+      meta: "2026 – now",
     },
     {
       name: "Meqasa",
       href: "https://meqasa.com",
-      description: "Frontend engineer, UI/UX (contract), leading the Meqasa version two rebuild.",
+      description: "Sole frontend engineer (UI/UX), rebuilding the site in Next.js with the CEO.",
       meta: "2023 – now",
     },
     {
       name: "Servinn",
       href: "https://www.servinn.co",
-      description: "Co-founder, building a hospitality ordering platform now live with venues.",
+      description: "Frontend engineer for a hospitality ordering platform now live with venues.",
       meta: "2022 – now",
     },
     {
@@ -79,10 +79,10 @@ export const DATA = {
       slug: "meqasa-v2",
       title: "Meqasa v2",
       tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
-      role: "Primary frontend engineer",
-      period: "2025 – now",
+      role: "Sole frontend engineer (UI/UX)",
+      period: "2023 – now",
       summary: [
-        "meqasa.com connects people in Ghana with homes, land and new developments. Its original PHP frontend was slow on phones and hard to change, so I rebuilt it in Next.js, React and TypeScript.",
+        "meqasa.com connects people in Ghana with homes, land and new developments. Its original PHP frontend was slow on phones and hard to change. As the sole frontend engineer, working directly with the CEO, I set the UI/UX direction for the new site, designed the screens that became its blueprint, and rebuilt it in Next.js, React and TypeScript.",
         "Because listings, prices and ads must always be current, I designed a rendering and caching approach that streams each page fresh from the backend, recorded the decisions in architecture decision records, and enforced them with automated tests. The rebuild is deployed pre-launch ahead of the public switch-over.",
       ],
       highlights: [
@@ -101,7 +101,7 @@ export const DATA = {
       role: "Owned end to end",
       period: "2026",
       summary: [
-        "AmaliAI is AmaliTech's internal AI platform. Its mock interviewer lets employees rehearse spoken interviews before internal interviews and promotions.",
+        "AmaliTech's internal AI platform includes a mock interviewer that lets employees rehearse spoken interviews before internal interviews and promotions.",
         "When I took it over, the voice mode had silently stopped working and the scoring had never actually run. I turned it into a working practice platform: interviews grounded in each person's CV and target job, graded answer by answer, with a scored report and a history to track progress.",
       ],
       highlights: [
@@ -116,11 +116,11 @@ export const DATA = {
       slug: "servinn",
       title: "Servinn",
       tagline: "QR ordering for guests and a sales dashboard for venues, live with real venues.",
-      role: "Co-founder, frontend",
+      role: "Frontend engineer",
       period: "2022 – now",
       href: "https://www.servinn.co",
       summary: [
-        "Servinn is a hospitality platform I co-founded and have taken from first commit to venues taking real orders and payments through it. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
+        "Servinn is a hospitality ordering platform now live with venues taking real orders and payments through it. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
         "I own the frontend across both products: the guest ordering app and the venue dashboard.",
       ],
       highlights: [
@@ -135,7 +135,7 @@ export const DATA = {
       slug: "bonsu-capital",
       title: "Bonsu Capital",
       tagline: "Investment fund dashboard with online contributions via Paystack.",
-      role: "Frontend developer (contract)",
+      role: "Frontend engineer (contract)",
       period: "2024",
       href: "https://bonsucapital.com",
       summary: [
