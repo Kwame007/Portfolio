@@ -48,7 +48,7 @@ export const DATA = {
     {
       name: "AmaliTech",
       href: "/projects/ai-mock-interviewer",
-      description: "Frontend engineer on the company's internal AI platform, used by 400+ employees.",
+      description: "Frontend engineer on the company's internal AI platform, available to 400+ employees.",
       meta: "2026 – now",
     },
     {
@@ -78,13 +78,17 @@ export const DATA = {
       name: "Speaker",
       description: "From Agent to Orchestra: agentic coding with Claude Code.",
     },
+    {
+      name: "Instructor",
+      description: "Taught a beginner JavaScript class series on building interactive web pages.",
+    },
   ] satisfies Row[],
 
   projects: [
     {
       slug: "meqasa-v2",
       title: "Meqasa v2",
-      tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
+      tagline: "Rebuilt Ghana's property listings site: search layout and filters now appear immediately, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
       period: "2023 – now",
       href: "https://test.meqasa.com",
@@ -95,7 +99,7 @@ export const DATA = {
       ],
       highlights: [
         "Wrote 797 of 800 commits and all 173 merged pull requests: 31 pages covering search, property and development details, and agent and developer directories.",
-        "Search now shows its layout and filters at first byte instead of up to ~1.3 seconds later with the results.",
+        "Search now shows its layout and filters at first byte instead of waiting up to ~1.2 seconds for the results (measured in testing).",
         "Cut first-load JavaScript on key pages by up to 14% by removing unused libraries and loading heavy features on demand.",
         "Built the call, WhatsApp and email contact flow to agents and developers, with SMS phone verification.",
         "Set up ~750 automated tests, type checks and production builds on every change, plus zero-downtime deployments.",
