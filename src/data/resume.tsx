@@ -37,7 +37,7 @@ export const DATA = {
       name: "AmaliTech",
       href: "https://amalitech.com",
       description: "Frontend engineer on AmaliAI, the company's internal AI platform.",
-      meta: "2026",
+      meta: "2026 – 2027",
     },
     {
       name: "Meqasa",
@@ -80,7 +80,7 @@ export const DATA = {
       title: "Meqasa v2",
       tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
       role: "Primary frontend engineer",
-      period: "2025 – 2026",
+      period: "2025 – now",
       summary: [
         "meqasa.com connects people in Ghana with homes, land and new developments. Its original PHP frontend was slow on phones and hard to change, so I rebuilt it in Next.js, React and TypeScript.",
         "Because listings, prices and ads must always be current, I designed a rendering and caching approach that streams each page fresh from the backend, recorded the decisions in architecture decision records, and enforced them with automated tests. The rebuild is deployed pre-launch ahead of the public switch-over.",
