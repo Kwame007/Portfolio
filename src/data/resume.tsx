@@ -216,7 +216,7 @@ export const DATA = {
       ],
       "highlights": [
         "Lazy-loaded a ~1.6 MB diagram library, the syntax highlighter and an interview screen out of the initial bundle.",
-        "Traced 4–8 s production loads to server settings (no compression, nothing cached); the fix shrinks first downloads by ~80%.",
+        "Traced 4–8s production loads to server settings (no compression, nothing cached); the fix shrinks first downloads by ~80%.",
         "Built source citations that open the exact SharePoint or Confluence document behind each AI answer.",
         "Set up frontend error monitoring with Sentry, including sampling and personal-data scrubbing.",
         "Ran the Angular 17 → 20 phases of the upgrade, with baselines, a smoke checklist per phase and reproducible builds.",
