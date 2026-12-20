@@ -76,7 +76,7 @@ export const DATA = {
     },
     {
       name: "Speaker",
-      description: "From Agent to Orchestra: agentic coding with Claude Code.",
+      description: "From Agent to Orchestration: agentic coding, sub-agents and Claude Code skills.",
     },
   ] satisfies Row[],
 
