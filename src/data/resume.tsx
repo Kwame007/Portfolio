@@ -48,35 +48,35 @@ export const DATA = {
     {
       name: "AmaliTech",
       href: "/projects/ai-mock-interviewer",
-      description: "Frontend engineer on the company's internal AI platform, used by 400+ employees.",
-      meta: "2026 – now",
+      description: "Frontend engineer on the company's internal AI platform, available to 400+ employees.",
+      meta: "Feb 2026 – now",
     },
     {
       name: "Meqasa",
       href: "/projects/meqasa-v2",
       description: "Sole frontend engineer (UI/UX), rebuilding the site in Next.js with the CEO.",
-      meta: "2023 – now",
+      meta: "Mar 2023 – now",
     },
     {
       name: "Servinn",
       href: "/projects/servinn",
       description: "Frontend engineer for a hospitality ordering platform, from guest QR ordering to the venue dashboard.",
-      meta: "2022 – now",
+      meta: "Dec 2022 – now",
     },
   ] satisfies Row[],
 
   community: [
     {
-      name: "Intern coordinator",
+      name: "Intern Programme Coordinator",
       description: "Ran feedback for 14 frontend interns across two cohorts.",
     },
     {
       name: "Mentor",
-      description: "Helped a junior developer grow through AmaliTech's internship programme.",
+      description: "Helped a junior developer grow through AmaliTech's internship programme, including a beginner JavaScript class series on building interactive web pages.",
     },
     {
       name: "Speaker",
-      description: "From Agent to Orchestra: agentic coding with Claude Code.",
+      description: "Presented From Agent to Orchestration to the company's frontend community, with a live demo of orchestrating AI coding sub-agents and Claude Code skills.",
     },
   ] satisfies Row[],
 
@@ -84,9 +84,9 @@ export const DATA = {
     {
       slug: "meqasa-v2",
       title: "Meqasa v2",
-      tagline: "Rebuilt Ghana's property listings site: search pages show up to 1.3s sooner, backed by ~750 tests.",
+      tagline: "Rebuilt Ghana's property listings site: search layout and filters now appear immediately, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
-      period: "2023 – now",
+      period: "Mar 2023 – now",
       href: "https://test.meqasa.com",
       hrefLabel: "visit the pre-launch site",
       summary: [
@@ -95,7 +95,7 @@ export const DATA = {
       ],
       highlights: [
         "Wrote 797 of 800 commits and all 173 merged pull requests: 31 pages covering search, property and development details, and agent and developer directories.",
-        "Search now shows its layout and filters at first byte instead of up to ~1.3 seconds later with the results.",
+        "Search now shows its layout and filters at first byte instead of waiting up to ~1.2 seconds for the results (measured in testing).",
         "Cut first-load JavaScript on key pages by up to 14% by removing unused libraries and loading heavy features on demand.",
         "Built the call, WhatsApp and email contact flow to agents and developers, with SMS phone verification.",
         "Set up ~750 automated tests, type checks and production builds on every change, plus zero-downtime deployments.",
@@ -201,10 +201,10 @@ export const DATA = {
     },
     {
       "slug": "ai-platform",
-      "title": "Internal AI platform: speed, resilience and upgrade",
-      "tagline": "Cut ~1.6 MB from every first load, made one bad request stop locking users out, and ran the framework upgrade.",
+      "title": "Internal AI platform",
+      "tagline": "~1.6 MB off every first load, no more app-wide lockouts from one failed request, and Angular 17 → 20 shipped phase by phase.",
       "role": "Frontend engineer",
-      "period": "2026",
+      "period": "Feb 2026 – now",
       "note": "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
       "summary": [
         "AmaliTech's internal AI platform is available to all 400+ employees: they use it to ask questions across company documents in SharePoint and Confluence, practise interviews and take skill assessments.",
@@ -212,7 +212,7 @@ export const DATA = {
       ],
       "highlights": [
         "Lazy-loaded a ~1.6 MB diagram library, the syntax highlighter and an interview screen out of the initial bundle.",
-        "Traced 4–8 s production loads to server settings (no compression, nothing cached); the fix shrinks first downloads by ~80%.",
+        "Traced 4–8s production loads to server settings (no compression, nothing cached); the fix shrinks first downloads by ~80%.",
         "Built source citations that open the exact SharePoint or Confluence document behind each AI answer.",
         "Set up frontend error monitoring with Sentry, including sampling and personal-data scrubbing.",
         "Ran the Angular 17 → 20 phases of the upgrade, with baselines, a smoke checklist per phase and reproducible builds.",
@@ -268,9 +268,9 @@ export const DATA = {
     {
       slug: "servinn",
       title: "Servinn",
-      tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue.",
+      tagline: "QR ordering for guests and a full management dashboard for venues, piloted with a venue that still uses it.",
       role: "Frontend engineer",
-      period: "2022 – now",
+      period: "Dec 2022 – now",
       href: "https://www.servinn.co",
       summary: [
         "Servinn grew out of a problem my college friend Bawuah Boakye and I kept seeing in Ghana: hospitality venues juggling orders, payments and staff by hand. We built it together into a two-sided ordering platform and piloted it with a venue that has kept using it since. Guests scan a QR code to browse a venue's menu, order and pay; venues use a dashboard to manage branches, menus, orders, staff, payments and taxes.",
