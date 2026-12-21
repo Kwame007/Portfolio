@@ -62,10 +62,6 @@ export default function Page() {
           and reliability. Outside shipping, I&apos;ve coordinated interns and mentored a junior
           developer, including teaching beginner JavaScript.
         </p>
-        <p>
-          Lately I&apos;m exploring <Em>Python</Em> and data engineering, so I understand the
-          pipelines and data behind the AI products I build, not just the interface on top.
-        </p>
       </div>
 
       <Section title="Work">
