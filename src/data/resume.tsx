@@ -55,7 +55,7 @@ export const DATA = {
       name: "Meqasa",
       href: "/projects/meqasa-v2",
       description: "Sole frontend engineer (UI/UX), rebuilt the site in Next.js with the CEO.",
-      meta: "Mar 2023 – Mar 2025",
+      meta: "Mar 2023 – May 2025",
     },
     {
       name: "Servinn",
@@ -86,7 +86,7 @@ export const DATA = {
       title: "Meqasa v2",
       tagline: "Rebuilt Ghana's property listings site: search layout and filters now appear immediately, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
-      period: "Mar 2023 – Mar 2025",
+      period: "Mar 2023 – May 2025",
       href: "https://test.meqasa.com",
       hrefLabel: "visit the pre-launch site",
       summary: [
