@@ -59,8 +59,8 @@ export default function Page() {
         <p>
           I work mostly in <Em>TypeScript</Em>, <Em>Angular</Em>, <Em>React</Em> and{" "}
           <Em>Next.js</Em>, and I care about the unglamorous parts too: performance, security
-          and reliability. Outside shipping, I&apos;ve coordinated interns, mentored a junior
-          developer and taught beginner JavaScript.
+          and reliability. Outside shipping, I&apos;ve coordinated interns and mentored a junior
+          developer, including teaching beginner JavaScript.
         </p>
         <p>
           Lately I&apos;m exploring <Em>Python</Em> and data engineering, so I understand the

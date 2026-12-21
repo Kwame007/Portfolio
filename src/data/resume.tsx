@@ -67,7 +67,7 @@ export const DATA = {
 
   community: [
     {
-      name: "Intern coordinator",
+      name: "Intern Programme Coordinator",
       description: "Ran feedback for 14 frontend interns across two cohorts.",
     },
     {
