@@ -49,13 +49,13 @@ export const DATA = {
       name: "AmaliTech",
       href: "/projects/ai-mock-interviewer",
       description: "Frontend engineer on the company's internal AI platform, available to 400+ employees.",
-      meta: "Feb 2026 – now",
+      meta: "Feb 2026 – Jan 2027",
     },
     {
       name: "Meqasa",
       href: "/projects/meqasa-v2",
-      description: "Sole frontend engineer (UI/UX), rebuilding the site in Next.js with the CEO.",
-      meta: "Mar 2023 – now",
+      description: "Sole frontend engineer (UI/UX), rebuilt the site in Next.js with the CEO.",
+      meta: "Mar 2023 – Mar 2025",
     },
     {
       name: "Servinn",
@@ -86,7 +86,7 @@ export const DATA = {
       title: "Meqasa v2",
       tagline: "Rebuilt Ghana's property listings site: search layout and filters now appear immediately, backed by ~750 tests.",
       role: "Sole frontend engineer (UI/UX)",
-      period: "Mar 2023 – now",
+      period: "Mar 2023 – Mar 2025",
       href: "https://test.meqasa.com",
       hrefLabel: "visit the pre-launch site",
       summary: [
@@ -204,7 +204,7 @@ export const DATA = {
       "title": "Internal AI platform",
       "tagline": "~1.6 MB off every first load, no more app-wide lockouts from one failed request, and Angular 17 → 20 shipped phase by phase.",
       "role": "Frontend engineer",
-      "period": "Feb 2026 – now",
+      "period": "Feb 2026 – Jan 2027",
       "note": "Internal tool, not publicly accessible. Happy to walk through it in an interview.",
       "summary": [
         "AmaliTech's internal AI platform is available to all 400+ employees: they use it to ask questions across company documents in SharePoint and Confluence, practise interviews and take skill assessments.",
