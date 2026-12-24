@@ -41,7 +41,7 @@ export const DATA = {
   booking: "",
   social: {
     github: "https://github.com/Kwame007",
-    linkedin: "https://www.linkedin.com/in/clement-adjei-2474aa1b2/",
+    linkedin: "https://www.linkedin.com/in/clement-adjei/",
   },
 
   work: [
