@@ -32,7 +32,7 @@ export type CaseStudy = {
 export const DATA = {
   name: "Clement Adjei",
   role: "Software Engineer (Frontend) · AI Products | Angular, React, Next.js, TypeScript",
-  url: "https://portfolio-kwame007s-projects.vercel.app",
+  url: "https://clement-adjei.codes",
   description:
     "Software engineer building AI-powered products and the fast, reliable interfaces around them.",
   email: "clementnyarkoadjei007@gmail.com",
