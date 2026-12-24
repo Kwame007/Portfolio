@@ -100,7 +100,7 @@ export const DATA = {
         "Built the call, WhatsApp and email contact flow to agents and developers, with SMS phone verification.",
         "Set up ~750 automated tests, type checks and production builds on every change, plus zero-downtime deployments.",
       ],
-      stack: ["Next.js 15", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Vitest", "Playwright", "GitHub Actions", "AWS"],
+      stack: ["Next.js 15", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Vitest", "GitHub Actions", "AWS"],
       decisions: [
         {
           "title": "Freshness on a host that can't invalidate a cache",
