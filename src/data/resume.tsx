@@ -32,7 +32,7 @@ export type CaseStudy = {
 export const DATA = {
   name: "Clement Adjei",
   role: "Software Engineer (Frontend) · AI Products | Angular, React, Next.js, TypeScript",
-  url: "https://portfolio-kwame007s-projects.vercel.app",
+  url: "https://clement-adjei.codes",
   description:
     "Software engineer building AI-powered products and the fast, reliable interfaces around them.",
   email: "clementnyarkoadjei007@gmail.com",
@@ -41,7 +41,7 @@ export const DATA = {
   booking: "",
   social: {
     github: "https://github.com/Kwame007",
-    linkedin: "https://www.linkedin.com/in/clement-adjei-2474aa1b2/",
+    linkedin: "https://www.linkedin.com/in/clement-adjei/",
   },
 
   work: [
@@ -100,7 +100,7 @@ export const DATA = {
         "Built the call, WhatsApp and email contact flow to agents and developers, with SMS phone verification.",
         "Set up ~750 automated tests, type checks and production builds on every change, plus zero-downtime deployments.",
       ],
-      stack: ["Next.js 15", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Vitest", "Playwright", "GitHub Actions", "AWS"],
+      stack: ["Next.js 15", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Vitest", "GitHub Actions", "AWS"],
       decisions: [
         {
           "title": "Freshness on a host that can't invalidate a cache",
